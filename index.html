@@ -4,15 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Guilherme Araujo · Full Stack</title>
-  <meta name="description" content="Guilherme Araujo, desenvolvedor full stack. Laravel, React, React Native, APIs, Linux e Docker. Criador do Comandu e do SQL to Eloquent." />
+  <meta name="description" content="Guilherme Araujo, desenvolvedor full stack. Laravel, React, React Native, APIs, Linux e Docker. Projetos: Belecar, Comandu e SQL to Eloquent." />
   <meta name="theme-color" content="#1B2233" />
   <meta property="og:title" content="Guilherme Araujo · Full Stack" />
-  <meta property="og:description" content="Desenvolvedor full stack. Laravel, React, APIs, cloud, o Comandu na Google Play e o pacote SQL to Eloquent." />
+  <meta property="og:description" content="Desenvolvedor full stack. Laravel, React, APIs, cloud, Belecar, Comandu e SQL to Eloquent." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233568d4'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-size='16' font-weight='700' fill='%23fff'%3EG%3C/text%3E%3C/svg%3E" />
   <link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="como-fica.css" />
+  <link rel="stylesheet" href="estilo.css" />
 </head>
 <body>
   <header class="site-header" id="header">
@@ -51,9 +51,9 @@
             e React Native no mobile, além de Linux e Docker na operação e no deploy.
           </p>
           <p class="home-lead home-lead-2">
-            Em paralelo, desenvolvi o <strong>Comandu</strong>, app na Google Play
-            para aprender Linux e Git, e o <strong>SQL to Eloquent</strong>, pacote Laravel
-            que gera código a partir de schemas SQL.
+            Entre os projetos: o <strong>Belecar</strong>, SaaS para lava-rápido e oficinas;
+            o <strong>Comandu</strong>, app na Google Play; e o <strong>SQL to Eloquent</strong>,
+            pacote Laravel.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contato">
@@ -79,6 +79,12 @@
               </a>
             </li>
             <li>
+              <a href="https://belecar.com.br" target="_blank" rel="noopener">
+                <i data-lucide="globe" aria-hidden="true"></i>
+                belecar.com.br
+              </a>
+            </li>
+            <li>
               <a href="https://comandu.com.br" target="_blank" rel="noopener">
                 <i data-lucide="globe" aria-hidden="true"></i>
                 comandu.com.br
@@ -93,12 +99,13 @@
             <div class="term-body">
               <div class="term-line"><span class="p">$</span> <span class="c">cat profile.md</span></div>
               <div class="term-line">role: full stack developer</div>
-              <div class="term-line">focus: apps · apis · packages</div>
-              <div class="term-line">product: <span class="warn">comandu</span> @ play store</div>
+              <div class="term-line">focus: saas · apps · packages</div>
+              <div class="term-line">saas: <span class="warn">belecar</span></div>
+              <div class="term-line">app: <span class="warn">comandu</span> @ play store</div>
               <div class="term-line">package: <span class="warn">sql-to-eloquent</span></div>
-              <div class="term-line">stack: laravel · react native · firebase</div>
-              <div class="term-line"><span class="p">$</span> <span class="c">composer require gui1535/sql-to-eloquent</span></div>
-              <div class="term-line"><span class="ok">published on packagist</span></div>
+              <div class="term-line">stack: laravel · react · react native</div>
+              <div class="term-line"><span class="p">$</span> <span class="c">open https://belecar.com.br</span></div>
+              <div class="term-line"><span class="ok">live</span></div>
               <div class="term-line"><span class="p">$</span> <span class="cursor-blink"></span></div>
             </div>
           </div>
@@ -121,9 +128,8 @@
           </p>
           <p>
             Comecei na empresa em 2022 como estagiário de desenvolvimento web,
-            com base em PHP e Laravel. Em paralelo, desenvolvi o Comandu do início
-            ao fim e publiquei o SQL to Eloquent, biblioteca open source para
-            gerar artefatos Laravel a partir de dumps SQL.
+            com base em PHP e Laravel. Em paralelo, desenvolvi projetos como o
+            Belecar, o Comandu e o SQL to Eloquent.
           </p>
           <p>
             Na Trivia Trens, em tempo integral, faço manutenção preventiva e corretiva
@@ -186,6 +192,29 @@
         </div>
 
         <div class="projects">
+          <div class="project-block project-block--brand reveal">
+            <div class="project-copy">
+              <span class="eyebrow">SaaS · Gestão automotiva</span>
+              <h3>Belecar</h3>
+              <p>
+                Sistema para lava-rápido, estética automotiva e oficinas: agenda,
+                clientes, orçamentos, vendas, ordens de serviço, estoque, financeiro
+                e relatórios. Multi-empresa, permissões por funcionário e assistente
+                Belecar AI por texto ou voz.
+              </p>
+              <p class="project-meta">Laravel · React · Inertia · TypeScript</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://belecar.com.br" target="_blank" rel="noopener">
+                  <span class="btn-shadow"></span>
+                  <span class="btn-face"><i data-lucide="globe" aria-hidden="true"></i> Visitar o site</span>
+                </a>
+              </div>
+            </div>
+            <aside class="project-brand" aria-hidden="true">
+              <img src="assets/belecar.svg" alt="" width="320" height="125" />
+            </aside>
+          </div>
+
           <div class="project-block reveal">
             <div class="project-copy">
               <span class="eyebrow">App · Google Play</span>
@@ -272,7 +301,7 @@
         <div class="section-head reveal">
           <span class="eyebrow">Competências</span>
           <h2>Tecnologias que utilizo</h2>
-          <p>Stack que já usei no trabalho, no Comandu e no SQL to Eloquent.</p>
+          <p>Stack que já usei no trabalho e nos projetos Belecar, Comandu e SQL to Eloquent.</p>
         </div>
 
         <div class="skills-grid reveal">
@@ -410,7 +439,7 @@
           <h2>Vamos conversar</h2>
           <p>
             Aberto a oportunidades em desenvolvimento full stack e a conversas
-            sobre o Comandu ou o SQL to Eloquent.
+            sobre o Belecar, o Comandu ou o SQL to Eloquent.
           </p>
         </div>
         <ul class="contato reveal">

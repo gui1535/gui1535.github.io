@@ -620,8 +620,21 @@ code { font-family: var(--mono); }
   width: min(100%, 380px);
   justify-self: end;
 }
-.project-block--lib {
+.project-block--lib,
+.project-block--brand {
   grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
+}
+.project-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 380px);
+  justify-self: end;
+}
+.project-brand img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
 }
 .device { width: var(--w); filter: drop-shadow(0 30px 44px rgba(0, 0, 0, 0.55)); }
 .device-frame {
@@ -748,6 +761,7 @@ code { font-family: var(--mono); }
   .formacao,
   .project-block,
   .project-block--lib,
+  .project-block--brand,
   .skills-grid,
   .about-grid {
     grid-template-columns: 1fr;
@@ -756,7 +770,8 @@ code { font-family: var(--mono); }
     justify-content: center;
     margin-top: 8px;
   }
-  .project-term {
+  .project-term,
+  .project-brand {
     width: 100%;
     justify-self: stretch;
   }
